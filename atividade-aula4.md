@@ -26,7 +26,7 @@ Relatorio:
     L. ![Porta 5222 durante](/imagens/aula4/aula4_netstat_durante_a_sessao.png)
     M. ![w dentro da sessao SSH](/imagens/aula4/aula4_w_durantessessao_SSH.png)
 
-6) ouve problemas no redirecionamento de porna no powershell porque assinatura digital da maquina virtual mudou, então foram usados os comandos ssh-keygen -R "[127.0.0.1]:5222" e ssh -p 5222 vboxuser@127.0.0.1 para resolver e acessar a VM
+6) ouve problemas no redirecionamento de porna no powershell porque assinatura digital da maquina virtual mudou, então foram usados os comandos ssh-keygen -R "[127.0.0.1]:5222" e ssh -p 5222 vboxuser@127.0.0.1 para resolver e acessar a VM normalmente
 7) foi aprendido a como fazer o redirecionamento de rotas da Vm=M para o powershell atravez do SSH, aprendendo a criar o redirecionamento nas conrigurações da VM e conecatar no powershell.
 
 Atividade: Relatório Técnico
