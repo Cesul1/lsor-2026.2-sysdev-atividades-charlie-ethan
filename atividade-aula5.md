@@ -1,7 +1,7 @@
 Aula 05: Estrutura de Diretórios do Linux (FHS) e Pastas Departamentais com Permissões
 
 Relatorio:
-1) Charlie Ethan dos Santos Ugá Luna, 2024327037, 913-A, 09/11/2026
+1) Charlie Ethan dos Santos Ugá Luna, 2024327037, 913-A, 29/11/2026
 2) conhecer a arvore de diretorios padrão do linux(FHS), entender para qye serve cada pasta importante do sistema e montar uma estrutura de pastas de departamento em que cada equipe acessa a sua propria pasta
 3)  RAM: 1.5 GB, HardDisk: 32 GB, 1 processador. NAT e PLaca de Ponte, IP: 127.0.0.1/8
 4) 
