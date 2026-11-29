@@ -2,6 +2,12 @@ Aula 05: Estrutura de Diretórios do Linux (FHS) e Pastas Departamentais com Per
 
 Relatorio:
 1) Charlie Ethan dos Santos Ugá Luna, 2024327037, 913-A, 09/11/2026
+2) 
+3)  RAM: 1.5 GB, HardDisk: 32 GB, 1 processador. NAT e PLaca de Ponte, IP: 127.0.0.1/8
+4) 
+5) 
+6) 
+7) 
 
 Atividade: Relatório Técnico
 Cada aluno registra a prática no seu repositório de entrega (lsor-2026.2-sysdev-atividades-<nomedoaluno>), mantendo a mesma estrutura usada nas aulas anteriores.
