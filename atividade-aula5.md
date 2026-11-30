@@ -165,20 +165,21 @@ os comandos `id beltrano`, `ls -ld diretoria-dept`, `ls -l diretoria-dept/`, `ls
 
 ### Tabela de comandos
 
-Comando 	O que significa / o que faz
-cd /etc 	ele entra no diretorio /etc, onde fica os arquivos do sistema em geral
-pwd 	ele mostra o caminho completo do diretorio que você está no momento
-ls -F, ls -R, ls -ld 	eles servem para listar os conteudos, -F para identificar o tipo de cada item, -R lista as pastas e subpastas em partes menores, -ld mostra od detalhes da propria pasta, como as permissões e donos
-sudo tail -n 10 /var/log/auth.log 	executa como o admnistrador mostrando as ultimas 10 linhas do arquivo de log de autitenticação
-mkdir -p 	cria uma pasta e também cria todas as subpastas que vem depois ou pastas anteriores caso elas já não existam
-groupadd 	ele cria um novo grupo de usuarios
-usermod -aG 	ele adicona um usuario a um grupo sem tirar ele dos outros que está inserido
-id 	mostra os numeros de identificção e todos os grupos que o usuario faz parte
-chown -R dono:grupo 	muda o dono e o grupo de uma pasta ou arquivo, isso com tudo dentro dela
-chmod 770 / chmod 660 	muda as permissões de acesso, 770 dá acesso total ao dono e o grupo e bloqueia os outros, enquanto o 660 dá acesso limitado ao dono e o grupo
-touch 	ele cria um arquivo vazio
-su - x su 	os dois servem para trocar de usuario, o su - carrega tudo do usuario fazendo um login novo, enquanto o su deixa o ambiente e pasta do usuario anterior
-whoami 	mostra o nome do usuario que você está logado
+| Comando | O que significa / o que faz |
+| :--- | :--- |
+| cd /etc | ele entra no diretorio /etc, onde fica os arquivos do sistema em geral |
+| pwd | ele mostra o caminho completo do diretorio que você está no momento |
+| ls -F, ls -R, ls -ld | eles servem para listar os conteudos, -F para identificar o tipo de cada item, -R lista as pastas e subpastas em partes menores, -ld mostra od detalhes da propria pasta, como as permissões e donos |
+| sudo tail -n 10 /var/log/auth.log | executa como o admnistrador mostrando as ultimas 10 linhas do arquivo de log de autitenticação |
+| mkdir -p | cria uma pasta e também cria todas as subpastas que vem depois ou pastas anteriores caso elas já não existam |
+| groupadd | ele cria um novo grupo de usuarios |
+| usermod -aG | ele adicona um usuario a um grupo sem tirar ele dos outros que está inserido |
+| id | mostra os numeros de identificção e todos os grupos que o usuario faz parte |
+| chown -R dono:grupo | muda o dono e o grupo de uma pasta ou arquivo, isso com tudo dentro dela |
+| chmod 770 / chmod 660 | muda as permissões de acesso, 770 dá acesso total ao dono e o grupo e bloqueia os outros, enquanto o 660 dá acesso limitado ao dono e o grupo |
+| touch | ele cria um arquivo vazio |
+| su - x su | os dois servem para trocar de usuario, o su - carrega tudo do usuario fazendo um login novo, enquanto o su deixa o ambiente e pasta do usuario anterior |
+| whoami | mostra o nome do usuario que você está logado |
 
 6) no desafio de laboratorio acabei esquecendo de colocar o 770 no sudo chmod -R, para resolver apenas tive que refazer o comando agora com o 770 colocado
 7) Isso tudo é importante para evitar problemas de organização como alguem de outro grupo entar no seu grupo e acbar mexendo onde não deveria, e problemas de segurança como alguem querendo bagunças e/ou excluir arquivos e estruturas imporatantes de proposito
